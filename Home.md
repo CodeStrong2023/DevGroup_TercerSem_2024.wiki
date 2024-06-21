@@ -11,9 +11,9 @@
 
 ## Semana 8 (20/5 a 24/5):
 Trabajamos en los siguientes lenguajes:
-> Python: Creamos proyecto de catálogo de películas.
-> Java: Trabajamos con interfaces.
-> JS: Trabajamos con herencia, sobreescritura, clase Object y polimorfismo.
+* Python: Creamos proyecto de catálogo de películas.
+* Java: Trabajamos con interfaces.
+* JS: Trabajamos con herencia, sobreescritura, clase Object y polimorfismo.
 
 ## Semana 9 (27/5 a 31/5):
 ## Semana 10 (3/6 a 7/6):
