@@ -17,5 +17,9 @@ Trabajamos en los siguientes lenguajes:
 
 ## Semana 9 (27/5 a 31/5):
 ## Semana 10 (3/6 a 7/6):
+Trabajamos en los siguientes lenguajes:
+> Python: Trabajamos registros y transacciones con Postgresql.
+> Java: Desarrollamos una calculadora.
+> JS: Trabajamos con Herencia.
 ## Semana 11 (10/6 a 14/6):
 ## Semana 12 (17/6 a 21/6):
