@@ -71,3 +71,9 @@ Trabajamos en los siguientes lenguajes:
 * Python: NO HUBO CLASES.
 * Java: Proyecto estudiantes Parte 1.
 * JS: NO HUBO CLASES.
+
+## Semana 13 (24/6 a 28/6):
+Trabajamos en los siguientes lenguajes:
+* Python: 
+* Java: 
+* JS:
