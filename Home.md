@@ -74,6 +74,6 @@ Trabajamos en los siguientes lenguajes:
 
 ## Semana 13 (24/6 a 28/6):
 Trabajamos en los siguientes lenguajes:
-* Python: 
-* Java: 
-* JS:
+* Python: Capa de Datos (metodos: seleccionar, insertar, actualizar y eliminar), Pool de conexiones y metodos con Python y Postgresql
+* Java: Proyecto estudiantes Parte 2.
+* JS: Prácticas con JavaScript, CSS y HTML
